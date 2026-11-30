@@ -11,7 +11,7 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "",
       "home": true,
-      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1>Complex<br>Nanophotonics</h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
     },
     {
       "path": "/outreach-2",
@@ -86,7 +86,7 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "",
       "home": true,
-      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1>Complex<br>Nanophotonics</h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
     },
     {
       "path": "/team",
