@@ -6,10 +6,10 @@ The site needs Python 3.9 or newer to build. It has no package dependencies and 
 
 ## Current deployment
 
-- Website: [r1cc4rd0.github.io](https://r1cc4rd0.github.io/)
+- Website: [sapienzalab.org](https://sapienzalab.org/)
 - Repository: [r1cc4rd0/r1cc4rd0.github.io](https://github.com/r1cc4rd0/r1cc4rd0.github.io)
 - GitHub Actions builds, checks and deploys pushes to `main`.
-- The custom domain and DNS cutover remain pending; existing DNS records have not changed.
+- The custom domain is `sapienzalab.org`; the apex A records and `www` CNAME point to GitHub Pages. Confirm HTTPS before ending the previous hosting subscription.
 
 ## Preview locally
 
@@ -48,21 +48,21 @@ Run the build to check changes locally. Committing to `main` rebuilds and publis
 4. Run **Publish lab website** from the **Actions** tab if a new run does not start automatically.
 5. Wait for both build and deployment to succeed, then open the URL shown by the deployment. Review the desktop and mobile layouts, page navigation, images, videos, map, publication links, and downloads.
 
-The repository and GitHub Pages deployment are active at the URLs above. The custom domain has not been switched.
+The repository and GitHub Pages deployment are active at the URLs above. The apex custom domain is configured in GitHub Pages settings.
 
-## Move sapienzalab.org after review
+## Custom domain and DNS
 
 Keep the current hosting active until the new site works and the domain switch has been checked.
 
 1. Record the current DNS records and confirm where the domain is registered and where its DNS is managed. Changing hosting does not require transferring the domain registration.
 2. Verify ownership of `sapienzalab.org` in the intended GitHub account or organization.
-3. Set `www.sapienzalab.org` as the repository's custom domain **before** changing DNS.
-4. At the DNS provider, point the `www` CNAME to `ACCOUNT.github.io` without the repository name. Configure the apex `sapienzalab.org` using GitHub's documented A records or an appropriate ALIAS/ANAME. Configure both names so GitHub can redirect between them.
+3. Set `sapienzalab.org` as the repository's custom domain **before** changing DNS.
+4. At the DNS provider, point the `www` CNAME to `r1cc4rd0.github.io` without the repository name. Configure the apex `sapienzalab.org` using GitHub's documented A records or an appropriate ALIAS/ANAME. Configure both names so GitHub can redirect `www` to the apex domain.
 5. Preserve all email-related **MX**, **SPF**, **DKIM**, and **DMARC** records and any unrelated subdomains. Do not replace the domain's whole DNS zone or nameservers merely to change web hosting.
 6. Wait for DNS and certificate provisioning, then enable **Enforce HTTPS** in Pages. DNS changes may take up to 24 hours.
 7. Confirm both domain names, old page addresses, email delivery if applicable, images, videos, and downloads. Re-run the workflow after configuring the custom domain so canonical URLs and the sitemap use the final host.
 8. Retain a source backup and the previous DNS values. End the old hosting subscription only after confirming everything required has migrated, including any separately hosted files or services.
 
-The Actions deployment does not require a `CNAME` file; the custom domain is configured in repository Pages settings. No custom domain is activated by this source package.
+The Actions deployment does not require a `CNAME` file; `sapienzalab.org` is configured in repository Pages settings. The build defaults to this apex origin, and the workflow reads the origin from Pages settings.
 
 Official guidance: [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages), [custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), and [domain verification](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages).
