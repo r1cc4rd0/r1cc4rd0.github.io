@@ -2,6 +2,7 @@
 """Build the lab website using only Python's standard library."""
 import argparse
 import html
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -28,6 +29,13 @@ def build(base='', origin='https://www.sapienzalab.org'):
         shutil.rmtree(destination)
     destination.mkdir()
     shutil.copytree(ROOT / 'assets', destination / 'assets')
+    # A changed stylesheet gets a fresh URL instead of an older cached response.
+    stylesheet_urls = {}
+    for stylesheet in sorted((ROOT / 'assets/css').glob('*.css')):
+        digest = hashlib.sha256(stylesheet.read_bytes()).hexdigest()[:12]
+        versioned_name = stylesheet.stem + '.' + digest + stylesheet.suffix
+        shutil.copy2(stylesheet, destination / 'assets/css' / versioned_name)
+        stylesheet_urls['/assets/css/' + stylesheet.name] = '/assets/css/' + versioned_name
     for directory in ('wp-content', 's'):
         if (ROOT / directory).exists():
             shutil.copytree(ROOT / directory, destination / directory)
@@ -44,12 +52,16 @@ def build(base='', origin='https://www.sapienzalab.org'):
             hero_copy = page.get('hero_html') or '<h1>' + html.escape(page['label']) + '</h1>'
             hero = '<section class="hero' + (' hero-home' if page.get('home') else '') + '" aria-label="' + html.escape(page['label'], quote=True) + '">' + image_tag + '<div class="hero-copy">' + hero_copy + '</div></section>'
         body = template.substitute(title=html.escape(page['title']), description=html.escape(page['description'], quote=True), canonical=html.escape(canonical, quote=True), image_meta=('<meta property="og:image" content="' + html.escape(origin + base + image, quote=True) + '">' if image else ''), favicon=config['favicon'], body_class='has-hero' if image else 'no-hero', hero=hero, content=content)
+        for source_url, versioned_url in stylesheet_urls.items():
+            body = body.replace('href="' + source_url + '"', 'href="' + versioned_url + '"')
         body = rooted_links(body, base)
         output = destination / path / 'index.html'
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(body)
         canonical_urls.append(canonical)
     not_found = template.substitute(title='Page not found — Complex Nanophotonics Research Group', description='Find research, people and publications from the Complex Nanophotonics Research Group.', canonical=origin+base+'/', image_meta='', favicon=config['favicon'], body_class='no-hero', hero='', content='<div class="not-found"><h1>Page not found</h1><p>The page may have moved. Explore our research, team or publications using the navigation above.</p><a href="/">Return to the homepage</a></div>')
+    for source_url, versioned_url in stylesheet_urls.items():
+        not_found = not_found.replace('href="' + source_url + '"', 'href="' + versioned_url + '"')
     (destination/'404.html').write_text(rooted_links(not_found, base))
     (destination/'.nojekyll').touch()
     (destination/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+base+'/sitemap.xml\n')
