@@ -136,3 +136,17 @@ html #page-57a64ea59f745640fd5ab764 .image-block .sqs-block-image-figure {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* ERC logo: a further 20% reduction after the Research overview image adjustment. */
+html #page-57a64ea59f745640fd5ab764 #block-yui_3_17_2_1_1750177898941_61455 .sqs-block-image-figure {
+  width: 64%;
+}
+
+/* Keep funder details beside each project description. */
+.project-funding {
+  margin-top: 22px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+  font-size: 16px;
+  line-height: 1.6;
+}
