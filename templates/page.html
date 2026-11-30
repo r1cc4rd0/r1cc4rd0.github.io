@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  $image_meta
+  <link rel="icon" href="$favicon">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body class="$body_class">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-brand" href="/" aria-label="Complex Nanophotonics Research Group home">Complex<br>Nanophotonics<br>Research Group</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <details class="nav-group"><summary>About</summary><div class="nav-dropdown"><a href="/what-we-do/">What We Do</a><a href="/r-sapienza/">Riccardo Sapienza</a><a href="/contact/">Contact</a></div></details>
+      <a href="/team/">The Team</a>
+      <details class="nav-group"><summary>Research</summary><div class="nav-dropdown"><a href="/projects/">Overview</a><a href="/coral/">CORAL</a></div></details>
+      <a href="/outreach/">Outreach</a>
+      <a href="/read-me-1/">Publications</a>
+      <a class="nav-join" href="/take-action/">Join Us</a>
+    </nav>
+  </header>
+  $hero
+  <main id="main" class="page-content" tabindex="-1">$content</main>
+  <footer class="site-footer"><a class="footer-brand" href="/">Complex Nanophotonics Research Group</a><p>Department of Physics · Imperial College London</p><a href="mailto:r.sapienza@imperial.ac.uk">r.sapienza@imperial.ac.uk</a></footer>
+</body>
+</html>

@@ -1,0 +1,186 @@
+{
+  "title": "Complex Nanophotonics Research Group",
+  "favicon": "/assets/favicon.svg",
+  "pages": [
+    {
+      "path": "/",
+      "file": "home.html",
+      "title": "Complex Nanophotonics Research Group",
+      "label": "Complex Nanophotonics Research Group",
+      "description": "We study the physics of light at the nanoscale    Complex Nanophotonics    Learn More",
+      "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
+      "image_alt": "",
+      "home": true,
+      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1>Complex<br>Nanophotonics</h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+    },
+    {
+      "path": "/outreach-2",
+      "file": "outreach-2.html",
+      "title": "Outreach_news — Complex Nanophotonics Research Group",
+      "label": "Outreach_news",
+      "description": "We like to disseminate our work to the society through seminars, exhibitions and collaborations with artists.&nbsp;"
+    },
+    {
+      "path": "/outreach-2/2016/8/7/parallel-practice-makers-in-residency",
+      "file": "outreach-2__2016__8__7__parallel-practice-makers-in-residency.html",
+      "title": "PARALLEL PRACTICE - MAKERS IN RESIDENCY — Complex Nanophotonics Research Group",
+      "label": "PARALLEL PRACTICE - MAKERS IN RESIDENCY",
+      "description": "Together with the  Craft Council &nbsp;and King's College London Cultural Institute."
+    },
+    {
+      "path": "/read-me-1",
+      "file": "read-me-1.html",
+      "title": "Publications — Complex Nanophotonics Research Group",
+      "label": "Publications",
+      "description": "Our scientific output is often written in papers   Publications",
+      "image": "/assets/media/fb79c823032c-hydrophobic0132.webp",
+      "image_alt": "",
+      "hero_html": "<p>Our scientific output is often written in papers</p><h1>Publications</h1>"
+    },
+    {
+      "path": "/take-action",
+      "file": "take-action.html",
+      "title": "Join us — Complex Nanophotonics Research Group",
+      "label": "Join us",
+      "description": "Take Action    Join Us",
+      "image": "/assets/media/066ee0154e78-imp_130820_campus1_1287x782.webp",
+      "image_alt": "",
+      "hero_html": "<p><a href=\"/#\">Join Us</a></p><h1>Take Action</h1>"
+    },
+    {
+      "path": "/r-sapienza",
+      "file": "r-sapienza.html",
+      "title": "Riccardo Sapienza — Complex Nanophotonics Research Group",
+      "label": "Riccardo Sapienza",
+      "description": "Riccardo Sapienza",
+      "image": "/assets/media/038349609417-bones.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Riccardo Sapienza</h1>"
+    },
+    {
+      "path": "/what-we-do",
+      "file": "what-we-do.html",
+      "title": "What We Do — Complex Nanophotonics Research Group",
+      "label": "What We Do",
+      "description": "What We Do",
+      "image": "/assets/media/68f11792f9dd-multiplescatterin02blue.webp",
+      "image_alt": "",
+      "hero_html": "<h1>What We Do</h1>"
+    },
+    {
+      "path": "/projects",
+      "file": "projects.html",
+      "title": "Research — Complex Nanophotonics Research Group",
+      "label": "Research",
+      "description": "Research projects",
+      "image": "/assets/media/a4736122352e-Soraya_inthelabV2.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Research projects</h1>"
+    },
+    {
+      "path": "/home",
+      "file": "home-alias.html",
+      "title": "Complex Nanophotonics Research Group",
+      "label": "Complex Nanophotonics Research Group",
+      "description": "We study the physics of light at the nanoscale    Complex Nanophotonics    Learn More",
+      "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
+      "image_alt": "",
+      "home": true,
+      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1>Complex<br>Nanophotonics</h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+    },
+    {
+      "path": "/team",
+      "file": "team.html",
+      "title": "The Team — Complex Nanophotonics Research Group",
+      "label": "The Team",
+      "description": "The Team",
+      "image": "/assets/media/38e758212e59-OurTeam2025.webp",
+      "image_alt": "",
+      "hero_html": "<h1>The Team</h1>"
+    },
+    {
+      "path": "/outreach",
+      "file": "outreach.html",
+      "title": "Outreach — Complex Nanophotonics Research Group",
+      "label": "Outreach",
+      "description": "Outreach",
+      "image": "/assets/media/b456806161c8-RS_Utopia2016.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Outreach</h1>"
+    },
+    {
+      "path": "/projects-1",
+      "file": "projects-1.html",
+      "title": "Research — Complex Nanophotonics Research Group",
+      "label": "Research",
+      "description": "Research projects",
+      "image": "/assets/media/743c318cc04c-lines_abstract_background_point_scheme_1920x1080.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Research projects</h1>"
+    },
+    {
+      "path": "/contact",
+      "file": "contact.html",
+      "title": "Contact — Complex Nanophotonics Research Group",
+      "label": "Contact",
+      "description": "Contact",
+      "image": "/assets/media/0e952d889482-Cour_int-rieure_Imperial_College_1287x782.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Contact</h1>"
+    },
+    {
+      "path": "/outreach-1",
+      "file": "outreach-1.html",
+      "title": "Outreach — Complex Nanophotonics Research Group",
+      "label": "Outreach",
+      "description": "Research projects",
+      "image": "/assets/media/98f515a77d8c-tumblr_mjdttrQLOJ1rkz363o7_1280.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Research projects</h1>"
+    },
+    {
+      "path": "/hyperuniform",
+      "file": "hyperuniform.html",
+      "title": "Hyperuniform — Complex Nanophotonics Research Group",
+      "label": "Hyperuniform",
+      "description": "Hyperuniform project",
+      "image": "/assets/media/cb703eb04141-HPU_cropped.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Hyperuniform project</h1>"
+    },
+    {
+      "path": "/projects-2",
+      "file": "projects-2.html",
+      "title": "Research — Complex Nanophotonics Research Group",
+      "label": "Research",
+      "description": "Research projects",
+      "image": "/assets/media/743c318cc04c-lines_abstract_background_point_scheme_1920x1080.webp",
+      "image_alt": "",
+      "hero_html": "<h1>Research projects</h1>"
+    },
+    {
+      "path": "/coral",
+      "file": "coral.html",
+      "title": "CORAL — Complex Nanophotonics Research Group",
+      "label": "CORAL",
+      "description": "H2020-MSCA-ITN-2019 project CORAL - COntrolling network RAndom Lasers on chip",
+      "image": "/assets/media/e19af214d15d-822081720.webp",
+      "image_alt": "",
+      "hero_html": "<h1>H2020-MSCA-ITN-2019 project CORAL - COntrolling network RAndom Lasers on chip</h1>"
+    },
+    {
+      "path": "/romaintirole",
+      "file": "romaintirole.html",
+      "title": "Romain Tirole — Complex Nanophotonics Research Group",
+      "label": "Romain Tirole",
+      "description": "Research, people and publications from the Complex Nanophotonics Research Group at Imperial College London."
+    },
+    {
+      "path": "/grcposter2022",
+      "file": "grcposter2022.html",
+      "title": "Romain Tirole poster — Complex Nanophotonics Research Group",
+      "label": "Romain Tirole poster",
+      "description": "Research, people and publications from the Complex Nanophotonics Research Group at Imperial College London."
+    }
+  ]
+}

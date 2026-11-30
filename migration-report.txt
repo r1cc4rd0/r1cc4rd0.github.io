@@ -1,0 +1,73 @@
+SAPIENZALAB.ORG — GITHUB PAGES MIGRATION
+Prepared 30 November 2026
+
+STATUS
+Prepared and validated locally. GitHub repository publication and DNS cutover are still pending authenticated access. No domain records have been changed.
+Planned account: r1cc4rd0. An Imperial organisation repository is also possible if selected and access permits.
+
+PRESERVED
+19 public page routes (including historical off-menu pages), all meaningful source text and captions, 84 content/banner image assets, six video occurrences, blog date and author, contact location, and the existing /s/Phys-Rev-Lett-2011-Sapienza.pdf download.
+Images are hosted locally; Squarespace scripts, CDN image dependencies and tracking code have been removed. Vimeo, YouTube and OpenStreetMap remain external embeds.
+The visual design retains the existing navy/teal colours, photography and serif body text. It is a reconstruction rather than a pixel-identical Squarespace export.
+
+LAYOUT FIXES APPLIED
+- Navigation updated: Personal Pages removed from the menu; Research now contains Overview and CORAL.
+- Profile photographs align with complete biographies in consistent rows.
+- Portraits retain their source size rather than stretching.
+- Navigation labels increased to 14 px; the menu collapses earlier to avoid crowding.
+- Small-screen headings fit without splitting words awkwardly.
+- Image links have meaningful accessible labels; menus support Escape and keyboard focus.
+- Removed an orphan full-stop used as a photograph caption.
+- Homepage Research links now lead to /projects rather than /what-we-do.
+
+SUGGESTED NEXT IMPROVEMENTS (NOT APPLIED)
+1. Simplify the main menu to Research, People, Publications, Outreach and Contact. Move CORAL under Research and personal pages under People.
+2. Use shorter banners on internal pages so readers reach useful content sooner; retain the large homepage banner.
+3. Break Research into shorter summaries, with clear project headings and selected papers. Keep long text around 65–75 characters per line.
+4. Replace low-resolution portraits with consistent, higher-resolution crops.
+5. Review older recruitment links, roles and historical project dates. Some off-menu pages contain draft placeholder text; these remain available at their original URLs but are not in the navigation.
+
+LINK REPAIRS
+Four legacy WordPress PDFs already returned HTTP 404. Their publication links now use verified DOI landing pages:
+- Nature-Photon-2008-Gottardo.pdf -> https://doi.org/10.1038/nphoton.2008.102
+- nmat3402.pdf -> https://doi.org/10.1038/nmat3402
+- Nat-Mater-2006-Arsenault.pdf -> https://doi.org/10.1038/nmat1588
+- nl202255g.pdf -> https://doi.org/10.1021/nl202255g
+Those unavailable PDF URLs cannot be restored without the files.
+Corrected malformed Langevin, Photonics Online Meetup and Science Camp links.
+The old favicon returned HTTP404 and was replaced with a small local network icon.
+Recruitment destinations have been preserved; they have not been verified as current vacancies.
+
+VERIFICATION
+- Independent comparison: all 124 meaningful source text blocks, all captions and all 77 content-image occurrences preserved.
+- 19 routes and 429 local references pass the included check script.
+- Root hosting and /sapienzalab project-path builds both pass.
+- Desktop and narrow layouts reviewed in the browser. Widths 390 px (home and team) and 320 px (publications) rendered in responsive frames. Homepage and publications have no horizontal overflow at those widths.
+- Mobile Menu opens, closes with Escape, and exposes navigation.
+- GitHub Actions workflow configured to build and check before deploying.
+- Actual GitHub deployment, full external-link validity, DNS and production HTTPS remain unverified.
+
+PUBLISHING
+See README.md for source editing, build and deployment instructions.
+No CNAME is included before the domain cutover. Keep existing domain and email DNS records until the new hosting is confirmed. Retain the Squarespace subscription until the GitHub site and domain work.
+
+PRESERVED ROUTES
+/
+/outreach-2
+/outreach-2/2016/8/7/parallel-practice-makers-in-residency
+/read-me-1
+/take-action
+/r-sapienza
+/what-we-do
+/projects
+/home
+/team
+/outreach
+/projects-1
+/contact
+/outreach-1
+/hyperuniform
+/projects-2
+/coral
+/romaintirole
+/grcposter2022
