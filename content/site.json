@@ -40,12 +40,12 @@
     {
       "path": "/take-action",
       "file": "take-action.html",
-      "title": "Join us — Complex Nanophotonics Research Group",
-      "label": "Join us",
-      "description": "Take Action    Join Us",
+      "title": "Join Us — Complex Nanophotonics Research Group",
+      "label": "Join Us",
+      "description": "Enquiries about joining the Complex Nanophotonics Research Group at Imperial College London.",
       "image": "/assets/media/066ee0154e78-imp_130820_campus1_1287x782.webp",
       "image_alt": "",
-      "hero_html": "<p><a href=\"/#\">Join Us</a></p><h1>Take Action</h1>"
+      "hero_html": "<h1>Join Us</h1>"
     },
     {
       "path": "/r-sapienza",
