@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def rooted_links(markup, base):
     return re.sub(r'((?:href|src|poster)=([\"\']))/(?!/)', lambda m: m[1] + base + '/', markup)
 
-def build(base='', origin='https://www.sapienzalab.org'):
+def build(base='', origin='https://sapienzalab.org'):
     base = '/' + base.strip('/') if base.strip('/') else ''
     parsed = urlsplit(origin)
     if parsed.scheme not in ('http', 'https') or not parsed.netloc or parsed.path not in ('', '/') or parsed.query or parsed.fragment:
@@ -72,6 +72,6 @@ def build(base='', origin='https://www.sapienzalab.org'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base-path', default='')
-    parser.add_argument('--site-url', default='https://www.sapienzalab.org')
+    parser.add_argument('--site-url', default='https://sapienzalab.org')
     options = parser.parse_args()
     build(options.base_path, options.site_url)
