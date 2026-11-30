@@ -2,11 +2,11 @@ SAPIENZALAB.ORG — GITHUB PAGES MIGRATION
 Prepared 30 November 2026
 
 STATUS
-Prepared and validated locally. GitHub repository publication and DNS cutover are still pending authenticated access. No domain records have been changed.
-Planned account: r1cc4rd0. An Imperial organisation repository is also possible if selected and access permits.
+Published on GitHub Pages at https://r1cc4rd0.github.io/ from public repository r1cc4rd0/r1cc4rd0.github.io. GitHub Actions builds, checks and deploys main. The approved publications and thesis catalogue are live. Recent outreach additions are included in this source package.
+Custom-domain DNS cutover remains pending. No domain records have been changed.
 
 PRESERVED
-19 public page routes (including historical off-menu pages), all meaningful source text and captions, 84 content/banner image assets, six video occurrences, blog date and author, contact location, and the existing /s/Phys-Rev-Lett-2011-Sapienza.pdf download.
+The initial migration preserved 19 public page routes (including historical off-menu pages), source text and captions, 84 content/banner image assets, six video occurrences, blog date and author, contact location, and the existing /s/Phys-Rev-Lett-2011-Sapienza.pdf download. The later approved content updates are listed below; three additional outreach images are included.
 Images are hosted locally; Squarespace scripts, CDN image dependencies and tracking code have been removed. Vimeo, YouTube and OpenStreetMap remain external embeds.
 The visual design retains the existing navy/teal colours, photography and serif body text. It is a reconstruction rather than a pixel-identical Squarespace export.
 
@@ -21,7 +21,7 @@ LAYOUT FIXES APPLIED
 - Homepage Research links now lead to /projects rather than /what-we-do.
 
 SUGGESTED NEXT IMPROVEMENTS (NOT APPLIED)
-1. Simplify the main menu to Research, People, Publications, Outreach and Contact. Move CORAL under Research and personal pages under People.
+1. Consider simplifying the main menu further to Research, People, Publications, Outreach and Contact. CORAL is already under Research; Personal Pages is absent from the menu.
 2. Use shorter banners on internal pages so readers reach useful content sooner; retain the large homepage banner.
 3. Break Research into shorter summaries, with clear project headings and selected papers. Keep long text around 65–75 characters per line.
 4. Replace low-resolution portraits with consistent, higher-resolution crops.
@@ -40,12 +40,20 @@ Recruitment destinations have been preserved; they have not been verified as cur
 
 VERIFICATION
 - Independent comparison: all 124 meaningful source text blocks, all captions and all 77 content-image occurrences preserved.
-- 19 routes and 429 local references pass the included check script.
+- 19 routes and 436 local references pass the included check script.
 - Root hosting and /sapienzalab project-path builds both pass.
 - Desktop and narrow layouts reviewed in the browser. Widths 390 px (home and team) and 320 px (publications) rendered in responsive frames. Homepage and publications have no horizontal overflow at those widths.
 - Mobile Menu opens, closes with Escape, and exposes navigation.
 - GitHub Actions workflow configured to build and check before deploying.
-- Actual GitHub deployment, full external-link validity, DNS and production HTTPS remain unverified.
+- GitHub Actions deployment and public HTTPS on r1cc4rd0.github.io verified. Full external-link validity and custom-domain DNS/HTTPS cutover remain outstanding.
+
+APPROVED CONTENT UPDATES
+- Selected publications: 16 published journal papers grouped into four themes, including the user-requested older papers and Nature Communications 10, 5119 (2019).
+- PhD theses: 14 entries link to existing institutional repository records. No thesis PDF files were uploaded. Thesis year labels follow the approved cover dates.
+- Outreach: added the public inaugural lecture (7 October 2026), Anthony Harwood’s outreach animation (26 September 2025) and Imperial Lates: Weird Science (6 February 2025), with source links and credited images. The original ten outreach sections remain.
+- The Lates news recap contains a one-day date error; the official event listing establishes 6 February 2025. The event photograph’s embedded metadata credits Brendan Foster.
+- Recent LCN/Photon Beats and Festival reports did not establish this group’s participation, so no unverified new lab activity is claimed.
+- Existing Dean’s Showcase heading says 2025 but its caption says 2024; left unchanged pending a confirmed date.
 
 PUBLISHING
 See README.md for source editing, build and deployment instructions.

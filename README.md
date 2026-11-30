@@ -1,8 +1,15 @@
 # Sapienza Lab website
 
-Static migration of the public sapienzalab.org website for GitHub Pages. The original page addresses are preserved. Page text, image captions, and historical information are retained for review; see the migration report for existing link and content issues.
+Static migration of the public sapienzalab.org website for GitHub Pages. The original page addresses are preserved. The approved selected publications, linked PhD thesis catalogue and recent outreach additions are included; see the migration report for remaining historical content issues.
 
 The site needs Python 3.9 or newer to build. It has no package dependencies and no Squarespace runtime.
+
+## Current deployment
+
+- Website: [r1cc4rd0.github.io](https://r1cc4rd0.github.io/)
+- Repository: [r1cc4rd0/r1cc4rd0.github.io](https://github.com/r1cc4rd0/r1cc4rd0.github.io)
+- GitHub Actions builds, checks and deploys pushes to `main`.
+- The custom domain and DNS cutover remain pending; existing DNS records have not changed.
 
 ## Preview locally
 
@@ -41,7 +48,7 @@ Run the build to check changes locally. Committing to `main` rebuilds and publis
 4. Run **Publish lab website** from the **Actions** tab if a new run does not start automatically.
 5. Wait for both build and deployment to succeed, then open the URL shown by the deployment. Review the desktop and mobile layouts, page navigation, images, videos, map, publication links, and downloads.
 
-This package does not claim that a repository, public deployment, or domain switch has already been created.
+The repository and GitHub Pages deployment are active at the URLs above. The custom domain has not been switched.
 
 ## Move sapienzalab.org after review
 
