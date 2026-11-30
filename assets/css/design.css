@@ -1,6 +1,6 @@
 /* Static pink design. No animation or preview controls. */
 :root{--accent:#ff3dad;--accent-ink:#a90077;--accent-hover:#ff8bcc}
-html{--ink:#192329;--navy:#090d11;--teal:var(--accent-ink);--line:#d6dce0;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--serif:'Helvetica Neue',Helvetica,Arial,sans-serif;background:#fafbf9}
+:root{--ink:#192329;--navy:#090d11;--teal:var(--accent-ink);--line:#d6dce0;--sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--serif:'Helvetica Neue',Helvetica,Arial,sans-serif;background:#fafbf9}
 html body{background:#fafbf9;color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 html a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:5px}
 html a:hover{color:#10171c}
