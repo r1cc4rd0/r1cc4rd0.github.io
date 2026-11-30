@@ -30,12 +30,12 @@
     {
       "path": "/read-me-1",
       "file": "read-me-1.html",
-      "title": "Publications — Complex Nanophotonics Research Group",
-      "label": "Publications",
-      "description": "Our scientific output is often written in papers   Publications",
+      "title": "Selected publications — Complex Nanophotonics Research Group",
+      "label": "Selected publications",
+      "description": "Selected publications in nanophotonics and complex photonics, with links to PhD theses from the group.",
       "image": "/assets/media/fb79c823032c-hydrophobic0132.webp",
       "image_alt": "",
-      "hero_html": "<p>Our scientific output is often written in papers</p><h1>Publications</h1>"
+      "hero_html": "<h1>Selected publications</h1>"
     },
     {
       "path": "/take-action",
