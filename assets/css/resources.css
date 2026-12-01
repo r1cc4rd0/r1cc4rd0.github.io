@@ -1,0 +1,54 @@
+.page-resources .resources-intro { max-width: 74ch; margin-bottom: 40px; }
+.page-resources .resources-intro h2 { font-size: clamp(1.9rem,3.4vw,2.7rem); text-transform: none; letter-spacing: -.035em; line-height: 1.15; margin: 0 0 18px; }
+.page-resources .resources-intro > p { margin-bottom: 0; color: var(--muted); }
+.resource-list { display: grid; gap: 36px; }
+.resource-card { padding: 36px; background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--accent); }
+.resource-overview { display: grid; grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: 42px; align-items: start; }
+.resource-visual { margin: 0; min-width: 0; }
+.resource-media-frame { --media-inset: 22px; position: relative; aspect-ratio: 4/3; background: #f1f4f5; overflow: hidden; }
+.resource-media-frame > img,.resource-media-frame > a { position: absolute; inset: var(--media-inset); width: calc(100% - var(--media-inset) - var(--media-inset)); height: calc(100% - var(--media-inset) - var(--media-inset)); }
+.resource-media-frame img { display: block; object-fit: contain; }
+.resource-media-frame a img { width: 100%; height: 100%; }
+.resource-visual figcaption { margin-top: 14px; font-size: .875rem; line-height: 1.5; color: var(--muted); }
+.resource-category { margin: 0 0 10px; font: 700 .875rem/1.5 var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--accent-ink); }
+.page-resources .resource-copy h2 { font-size: clamp(1.9rem,3vw,2.45rem); text-transform: none; letter-spacing: -.035em; line-height: 1.15; margin: 0 0 20px; }
+.resource-copy > p:not(.resource-category) { margin-bottom: 24px; font-size: 1.06rem; }
+.resource-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 24px; }
+.resource-actions > a:not(.button-primary) { font-size: .94rem; font-weight: 600; text-underline-offset: 4px; }
+.resource-references { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--rule); }
+.resource-reference-grid { display: grid; gap: 12px; }
+.resource-reference { min-width: 0; }
+.page-resources .resource-citation { font-size: .94rem; line-height: 1.6; color: var(--muted); margin: 0; }
+.resource-citation-title { font-weight: 600; text-decoration: none; }
+.resource-citation-title:hover { text-decoration: underline; text-underline-offset: 4px; }
+.resource-citation-access { white-space: nowrap; }
+.resource-citation-access a { font-weight: 600; text-underline-offset: 3px; }
+.resource-citation-note { font-size: .875rem; }
+.resource-copy--wide > p:not(.resource-category) { max-width: 78ch; }
+.conference-list { margin-top: 26px; border-top: 1px solid var(--rule); }
+.conference-entry { padding: 26px 0; border-bottom: 1px solid var(--rule); }
+.conference-entry:last-child { padding-bottom: 0; border-bottom: 0; }
+.page-resources .conference-details h3 { font-size: 1.13rem; line-height: 1.4; letter-spacing: -.01em; text-transform: none; margin: 0 0 14px; }
+.page-resources .conference-details > p { max-width: 86ch; font-size: 1rem; line-height: 1.6; margin: 0 0 12px; }
+.conference-papers { margin-top: 18px; }
+.conference-links,.resource-links { display: flex; flex-wrap: wrap; gap: 9px 20px; }
+.conference-links a { font-size: .94rem; font-weight: 600; text-underline-offset: 4px; }
+.resource-links { margin-top: 12px; }
+.resource-links a { font-size: .875rem; font-weight: 600; text-underline-offset: 4px; }
+.page-resources .resource-note { font-size: .875rem; color: var(--muted); margin: 10px 0 0; line-height: 1.5; }
+@media (max-width:900px) {
+  .resource-card { padding: 28px; }
+  .resource-overview { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 28px; }
+  .resource-media-frame { --media-inset: 15px; }
+}
+@media (max-width:700px) {
+  .resource-overview { grid-template-columns: minmax(0,1fr); gap: 26px; }
+  .resource-visual { width: 100%; max-width: 400px; }
+}
+@media (max-width:640px) {
+  .page-resources .resources-intro { margin-bottom: 30px; }
+  .resource-card { padding: 22px; }
+  .resource-list { gap: 28px; }
+  .resource-copy > p:not(.resource-category) { font-size: 1rem; }
+  .resource-actions { gap: 18px; }
+}
