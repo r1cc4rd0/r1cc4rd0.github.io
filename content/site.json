@@ -12,7 +12,29 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "Abstract blue illustration of connected glowing points forming a network",
       "home": true,
-      "hero_html": "<p class=\"hero-affiliation\"><span>Imperial College London</span><span class=\"affiliation-divider\" aria-hidden=\"true\">·</span><span>Department of Physics</span></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p class=\"hero-description\">We explore how light interacts with matter at the nanoscale, and how to control it in space and time.</p><div class=\"hero-actions\"><a class=\"button-primary\" href=\"/projects/\">Explore research</a><a class=\"button-secondary\" href=\"/team/\">Meet the team</a></div>"
+      "hero_html": "<p class=\"hero-affiliation\"><span>Imperial College London</span><span class=\"affiliation-divider\" aria-hidden=\"true\">·</span><span>Department of Physics</span></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p class=\"hero-description\">We explore how light interacts with matter at the nanoscale, and how to control it in space and time.</p><div class=\"hero-actions\"><a class=\"button-primary\" href=\"/projects/\">Explore research</a><a class=\"button-secondary\" href=\"/team/\">Meet the team</a></div>",
+      "video": {
+        "src": "/assets/media/home-foresight-grey.mp4",
+        "poster": "/assets/media/home-foresight-grey-poster.jpg",
+        "poster_alt": "A photonic network shown during Riccardo Sapienza’s 2018 Imperial Tech Foresight talk",
+        "clips": [
+          {
+            "src": "/assets/media/home-foresight-grey.mp4",
+            "poster": "/assets/media/home-foresight-grey-poster.jpg",
+            "poster_alt": "A photonic network shown during Riccardo Sapienza’s 2018 Imperial Tech Foresight talk"
+          },
+          {
+            "src": "/assets/media/home-foresight-speaker-grey.mp4",
+            "poster": "/assets/media/home-foresight-speaker-grey-poster.jpg",
+            "poster_alt": "Riccardo Sapienza speaking during the 2018 Imperial Tech Foresight event"
+          },
+          {
+            "src": "/assets/media/home-inaugural-grey.mp4",
+            "poster": "/assets/media/home-inaugural-grey-poster.jpg",
+            "poster_alt": "Riccardo Sapienza’s 2026 public inaugural lecture at Imperial College London"
+          }
+        ]
+      }
     },
     {
       "path": "/outreach-2",

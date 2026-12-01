@@ -71,3 +71,58 @@ const updateActiveNavigation = () => {
 };
 updateActiveNavigation();
 window.addEventListener('hashchange', updateActiveNavigation);
+
+const heroVideo = document.querySelector('.hero-video');
+const heroVideoToggle = document.querySelector('.hero-video-toggle');
+if (heroVideo && heroVideoToggle) {
+  const clips = JSON.parse(heroVideo.dataset.clips || '[]');
+  if (clips.length > 1) {
+    const storageKey = 'sapienzalab-last-home-video';
+    let previous = null;
+    try { previous = localStorage.getItem(storageKey); } catch (_) { /* Selection still works without browser storage. */ }
+    const alternatives = clips.filter(clip => clip.src !== previous);
+    const choices = alternatives.length ? alternatives : clips;
+    const selected = choices[Math.floor(Math.random() * choices.length)];
+    const poster = document.querySelector('.hero-poster');
+    if (poster) {
+      poster.src = selected.poster;
+      poster.alt = selected.poster_alt;
+    }
+    heroVideo.poster = selected.poster;
+    heroVideo.querySelector('source').src = selected.src;
+    heroVideo.load();
+    try { localStorage.setItem(storageKey, selected.src); } catch (_) { /* Storage is optional. */ }
+  }
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let manuallyPaused = false;
+  const updateVideoControl = () => {
+    const paused = heroVideo.paused;
+    heroVideoToggle.dataset.paused = String(paused);
+    heroVideoToggle.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');
+  };
+  const syncVideoPlayback = () => {
+    heroVideo.muted = true;
+    heroVideo.hidden = reducedMotion.matches;
+    heroVideoToggle.hidden = reducedMotion.matches;
+    if (reducedMotion.matches || manuallyPaused || document.hidden) {
+      heroVideo.pause();
+    } else {
+      heroVideo.autoplay = true;
+      heroVideo.play().catch(updateVideoControl);
+    }
+    updateVideoControl();
+  };
+  heroVideo.addEventListener('playing', updateVideoControl);
+  heroVideo.addEventListener('pause', updateVideoControl);
+  heroVideo.addEventListener('error', () => {
+    heroVideo.hidden = true;
+    heroVideoToggle.hidden = true;
+  });
+  heroVideoToggle.addEventListener('click', () => {
+    manuallyPaused = !heroVideo.paused;
+    syncVideoPlayback();
+  });
+  reducedMotion.addEventListener('change', syncVideoPlayback);
+  document.addEventListener('visibilitychange', syncVideoPlayback);
+  syncVideoPlayback();
+}
