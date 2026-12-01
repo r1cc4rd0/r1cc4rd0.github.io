@@ -11,7 +11,7 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "Abstract blue illustration of connected glowing points forming a network",
       "home": true,
-      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+      "hero_html": "<p class=\"hero-affiliation\"><span>Imperial College London</span><span class=\"affiliation-divider\" aria-hidden=\"true\">·</span><span>Department of Physics</span></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p class=\"hero-description\">We explore how light interacts with matter at the nanoscale, and how to control it in space and time.</p><div class=\"hero-actions\"><a class=\"button-primary\" href=\"/projects/\">Explore research</a><a class=\"button-secondary\" href=\"/team/\">Meet the team</a></div>"
     },
     {
       "path": "/outreach-2",
@@ -86,7 +86,7 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "Abstract blue illustration of connected glowing points forming a network",
       "home": true,
-      "hero_html": "<p><em>We study the physics of light at the nanoscale</em></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p><a href=\"/what-we-do/\">Learn More</a></p>"
+      "hero_html": "<p class=\"hero-affiliation\"><span>Imperial College London</span><span class=\"affiliation-divider\" aria-hidden=\"true\">·</span><span>Department of Physics</span></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p class=\"hero-description\">We explore how light interacts with matter at the nanoscale, and how to control it in space and time.</p><div class=\"hero-actions\"><a class=\"button-primary\" href=\"/projects/\">Explore research</a><a class=\"button-secondary\" href=\"/team/\">Meet the team</a></div>"
     },
     {
       "path": "/team",
