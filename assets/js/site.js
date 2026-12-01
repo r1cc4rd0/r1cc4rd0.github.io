@@ -27,6 +27,26 @@ document.querySelectorAll('.nav-group').forEach(group => {
     });
   });
 });
+const researchGroup = document.querySelector('.nav-group-research');
+const researchLink = researchGroup?.querySelector('.nav-parent-link');
+const researchMenuKey = 'sapienzalab-research-menu';
+researchLink?.addEventListener('click', event => {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  researchGroup.open = true;
+  try {
+    sessionStorage.setItem(researchMenuKey, new URL(researchLink.href).pathname);
+  } catch (_) { /* Navigation still works if browser storage is unavailable. */ }
+});
+try {
+  if (researchGroup && sessionStorage.getItem(researchMenuKey) === location.pathname) {
+    sessionStorage.removeItem(researchMenuKey);
+    researchGroup.open = true;
+    if (window.matchMedia('(max-width: 1200px)').matches) {
+      toggle?.setAttribute('aria-expanded', 'true');
+      nav?.classList.add('is-open');
+    }
+  }
+} catch (_) { /* Keep the native link and disclosure available. */ }
 document.addEventListener('click', event => {
   if (!event.target.closest('.nav-group')) {
     document.querySelectorAll('.nav-group[open]').forEach(group => group.open = false);
