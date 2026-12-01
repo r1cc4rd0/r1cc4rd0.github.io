@@ -1,4 +1,4 @@
-/* Local visual proposal. Research and Team content structures are retained. */
+/* Shared presentation refinements. */
 :root { --surface: #fafbf9; --muted: #56636b; --rule: #d6dce0; }
 html body { background: var(--surface); }
 html .site-header { min-height: 100px; padding: 23px 4.5%; gap: 28px; }
@@ -6,6 +6,7 @@ html .has-hero .site-header { background: #090d11ed; }
 html .site-brand { font-size: .94rem; line-height: 1.04; }
 html .primary-nav { gap: 23px; font-size: .875rem; letter-spacing: .035em; }
 html .primary-nav summary { display: flex; gap: 9px; align-items: center; }
+html .primary-nav .nav-parent-link { flex: 1; }
 .nav-indicator { color: #aab6bd; font-size: 1rem; font-weight: 400; line-height: 1; }
 html .primary-nav .nav-join { padding: 13px 17px; }
 html .primary-nav [aria-current="location"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 9px; }
@@ -17,6 +18,13 @@ html .hero-image { opacity: .6; filter: saturate(.65) contrast(1.08); }
 html .hero:after { background: linear-gradient(90deg,#090d11e8 0%,#090d11a8 55%,#090d113d 100%); }
 html .page-content { max-width: 1240px; padding: 64px 48px 80px; }
 html .page-projects .page-content,html .page-team .page-content { max-width: 1200px; padding: 76px 48px 92px; }
+/* Give Research descriptions more space beside smaller illustrations. */
+@media (min-width:641px) {
+  html .page-projects .sqs-row > .sqs-col-6:first-child { width: 40%; }
+  html .page-projects .sqs-row > .sqs-col-6:last-child { width: 60%; }
+}
+html .page-projects #block-research-spark-logo .sqs-block-image-figure { max-width: 260px !important; }
+html .page-projects .video-embed iframe { height: auto; aspect-ratio: 16/9; }
 html .page-content p { line-height: 1.65; }
 html .page-lead { max-width: 48ch; font-size: clamp(1.45rem,2.4vw,2rem); line-height: 1.36; font-weight: 600; letter-spacing: -.025em; margin: 0 0 30px; }
 html .prose-measure { max-width: 72ch; }
