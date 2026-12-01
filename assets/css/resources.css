@@ -25,14 +25,15 @@
 .resource-citation-access a { font-weight: 600; text-underline-offset: 3px; }
 .resource-citation-note { font-size: .875rem; }
 .resource-copy--wide > p:not(.resource-category) { max-width: 78ch; }
-.conference-list { margin-top: 26px; border-top: 1px solid var(--rule); }
-.conference-entry { padding: 26px 0; border-bottom: 1px solid var(--rule); }
+.conference-list { margin-top: 20px; border-top: 1px solid var(--rule); }
+.conference-entry { padding: 20px 0; border-bottom: 1px solid var(--rule); }
 .conference-entry:last-child { padding-bottom: 0; border-bottom: 0; }
-.page-resources .conference-details h3 { font-size: 1.13rem; line-height: 1.4; letter-spacing: -.01em; text-transform: none; margin: 0 0 14px; }
-.page-resources .conference-details > p { max-width: 86ch; font-size: 1rem; line-height: 1.6; margin: 0 0 12px; }
-.conference-papers { margin-top: 18px; }
-.conference-links,.resource-links { display: flex; flex-wrap: wrap; gap: 9px 20px; }
-.conference-links a { font-size: .94rem; font-weight: 600; text-underline-offset: 4px; }
+.page-resources .conference-details h3 { font-size: 1.13rem; line-height: 1.4; letter-spacing: -.01em; text-transform: none; margin: 0 0 8px; }
+.page-resources .conference-details > p { font-size: 1rem; line-height: 1.6; margin: 0; }
+.conference-papers { margin-top: 10px; }
+.conference-links { display: inline; }
+.resource-links { display: flex; flex-wrap: wrap; gap: 9px 20px; }
+.conference-links a { font-size: .94rem; font-weight: 600; text-underline-offset: 4px; white-space: nowrap; }
 .resource-links { margin-top: 12px; }
 .resource-links a { font-size: .875rem; font-weight: 600; text-underline-offset: 4px; }
 .page-resources .resource-note { font-size: .875rem; color: var(--muted); margin: 10px 0 0; line-height: 1.5; }
