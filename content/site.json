@@ -16,7 +16,19 @@
       "video": {
         "src": "/assets/media/home-foresight-grey.mp4",
         "poster": "/assets/media/home-foresight-grey-poster.jpg",
-        "poster_alt": "Riccardo Sapienza presenting nanophotonics research at Imperial Tech Foresight in 2018"
+        "poster_alt": "A photonic network shown during Riccardo Sapienza’s 2018 Imperial Tech Foresight talk",
+        "clips": [
+          {
+            "src": "/assets/media/home-foresight-grey.mp4",
+            "poster": "/assets/media/home-foresight-grey-poster.jpg",
+            "poster_alt": "A photonic network shown during Riccardo Sapienza’s 2018 Imperial Tech Foresight talk"
+          },
+          {
+            "src": "/assets/media/home-foresight-speaker-grey.mp4",
+            "poster": "/assets/media/home-foresight-speaker-grey-poster.jpg",
+            "poster_alt": "Riccardo Sapienza speaking during the 2018 Imperial Tech Foresight event"
+          }
+        ]
       }
     },
     {
