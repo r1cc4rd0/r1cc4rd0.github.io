@@ -32,6 +32,16 @@
             "src": "/assets/media/home-inaugural-grey.mp4",
             "poster": "/assets/media/home-inaugural-grey-poster.jpg",
             "poster_alt": "Riccardo Sapienza’s 2026 public inaugural lecture at Imperial College London"
+          },
+          {
+            "src": "/assets/media/home-lab-grey.mp4",
+            "poster": "/assets/media/home-lab-grey-poster.jpg",
+            "poster_alt": "A researcher adjusting an optical experiment in the Complex Nanophotonics laboratory"
+          },
+          {
+            "src": "/assets/media/home-linkedin-grey.mp4",
+            "poster": "/assets/media/home-linkedin-grey-poster.jpg",
+            "poster_alt": "A researcher wearing laser safety goggles while presenting an optical experiment in the nanophotonics laboratory"
           }
         ]
       }
