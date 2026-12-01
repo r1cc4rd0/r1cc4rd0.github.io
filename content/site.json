@@ -181,6 +181,15 @@
       "title": "Romain Tirole poster — Complex Nanophotonics Research Group",
       "label": "Romain Tirole poster",
       "description": "Research, people and publications from the Complex Nanophotonics Research Group at Imperial College London."
+    },
+    {
+      "path": "/resources",
+      "file": "resources.html",
+      "label": "Resources",
+      "title": "Resources — Complex Nanophotonics Research Group",
+      "description": "Software and practical guides for modelling photonic networks, automating experiments and organising scientific meetings.",
+      "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
+      "image_alt": "Abstract blue illustration of connected glowing points forming a network"
     }
   ]
 }
