@@ -27,6 +27,11 @@
             "src": "/assets/media/home-foresight-speaker-grey.mp4",
             "poster": "/assets/media/home-foresight-speaker-grey-poster.jpg",
             "poster_alt": "Riccardo Sapienza speaking during the 2018 Imperial Tech Foresight event"
+          },
+          {
+            "src": "/assets/media/home-inaugural-grey.mp4",
+            "poster": "/assets/media/home-inaugural-grey-poster.jpg",
+            "poster_alt": "Riccardo Sapienza’s 2026 public inaugural lecture at Imperial College London"
           }
         ]
       }
