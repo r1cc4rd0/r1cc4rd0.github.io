@@ -17,22 +17,22 @@ html .hero-copy h1 { font-size: clamp(2.2rem,4.1vw,3.7rem); letter-spacing: -.04
 html .hero-image { opacity: .6; filter: saturate(.65) contrast(1.08); }
 html .hero:after { background: linear-gradient(90deg,#090d11e8 0%,#090d11a8 55%,#090d113d 100%); }
 html .page-content { max-width: 1240px; padding: 64px 48px 80px; }
-html .page-projects .page-content,html .page-team .page-content { max-width: 1200px; padding: 76px 48px 92px; }
+html .page-research .page-content,html .page-team .page-content { max-width: 1200px; padding: 76px 48px 92px; }
 /* Give Research descriptions more space beside smaller illustrations. */
 @media (min-width:641px) {
-  html .page-projects .sqs-row > .sqs-col-6:first-child { width: 40%; }
-  html .page-projects .sqs-row > .sqs-col-6:last-child { width: 60%; }
+  html .page-research .sqs-row > .sqs-col-6:first-child { width: 40%; }
+  html .page-research .sqs-row > .sqs-col-6:last-child { width: 60%; }
 }
-html .page-projects #block-research-spark-logo .sqs-block-image-figure { max-width: 260px !important; }
-html .page-projects .video-embed iframe { height: auto; aspect-ratio: 16/9; }
+html .page-research #block-research-spark-logo .sqs-block-image-figure { max-width: 234px !important; width: 90%; } /* SPARK logo 10% smaller, 2026-12-01 */
+html .page-research .video-embed iframe { height: auto; aspect-ratio: 16/9; }
 html .page-content p { line-height: 1.65; }
 html .page-lead { max-width: 48ch; font-size: clamp(1.45rem,2.4vw,2rem); line-height: 1.36; font-weight: 600; letter-spacing: -.025em; margin: 0 0 30px; }
 html .prose-measure { max-width: 72ch; }
 html .prose-measure p:not(.page-lead) { max-width: 72ch; }
-html .page-what-we-do main h2,html .page-r-sapienza main h2,html .page-contact main h2 { margin-top: 36px; margin-bottom: 20px; }
+html .page-about main h2,html .page-r-sapienza main h2,html .page-contact main h2 { margin-top: 36px; margin-bottom: 20px; }
 html .page-r-sapienza main h2:first-child,html .page-contact main h2:first-child { margin-top: 0; }
-html .page-what-we-do .spacer-block,html .page-r-sapienza .spacer-block { height: 12px; }
-html .page-take-action main { max-width: 1240px; padding-top: 70px; padding-bottom: 86px; }
+html .page-about .spacer-block,html .page-r-sapienza .spacer-block { height: 12px; }
+html .page-join main { max-width: 1240px; padding-top: 70px; padding-bottom: 86px; }
 html .join-intro { margin: 0; }
 html .button-primary,html .hero-copy a.button-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 15px 23px; border: 1px solid var(--accent); background: var(--accent); color: #090d11; font: 700 .9rem/1.35 var(--sans); letter-spacing: .01em; text-decoration: none; border-radius: 0; }
 html .button-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #090d11; }
@@ -133,7 +133,7 @@ html .footer-email { grid-column: 2; font-size: .94rem; color: #fff; text-underl
   html .hero-actions a.button-primary,html .hero-actions a.button-secondary { min-height: 48px; padding: 13px 16px; font-size: .875rem; }
   html .hero-actions a.button-secondary { border: 0; padding-left: 0; padding-right: 0; text-decoration: underline; text-underline-offset: 6px; }
   html .page-content { padding: 42px 22px 56px; }
-  html .page-projects .page-content,html .page-team .page-content { padding: 42px 22px 60px; }
+  html .page-research .page-content,html .page-team .page-content { padding: 42px 22px 60px; }
   html .page-lead { font-size: 1.45rem; line-height: 1.4; margin-bottom: 25px; }
   .home-intro { padding-bottom: 35px; margin-bottom: 35px; gap: 30px; }
   html .home-intro h2 { font-size: 1.9rem; }
@@ -149,5 +149,5 @@ html .footer-email { grid-column: 2; font-size: .94rem; color: #fff; text-underl
   .event-media { margin-bottom: 20px; }
   html .site-footer { padding: 34px 22px; }
   .footer-nav { gap: 23px; }
-  html .page-take-action main { padding: 44px 22px 58px; }
+  html .page-join main { padding: 44px 22px 58px; }
 }

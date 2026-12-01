@@ -1,13 +1,14 @@
 {
   "title": "Complex Nanophotonics Research Group",
   "favicon": "/assets/favicon-network.svg",
+  "share_image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
   "pages": [
     {
       "path": "/",
       "file": "home.html",
       "title": "Complex Nanophotonics Research Group",
       "label": "Complex Nanophotonics Research Group",
-      "description": "We study the physics of light at the nanoscale    Complex Nanophotonics    Learn More",
+      "description": "Complex Nanophotonics Research Group at Imperial College London: time-varying metamaterials, network lasers and neuromorphic photonics, and single-emitter nano-optics.",
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "Abstract blue illustration of connected glowing points forming a network",
       "home": true,
@@ -18,18 +19,18 @@
       "file": "outreach-2.html",
       "title": "Outreach_news — Complex Nanophotonics Research Group",
       "label": "Outreach_news",
-      "description": "We like to disseminate our work to the society through seminars, exhibitions and collaborations with artists.&nbsp;"
+      "description": "Outreach news from the Complex Nanophotonics group."
     },
     {
       "path": "/outreach-2/2016/8/7/parallel-practice-makers-in-residency",
       "file": "outreach-2__2016__8__7__parallel-practice-makers-in-residency.html",
       "title": "PARALLEL PRACTICE - MAKERS IN RESIDENCY — Complex Nanophotonics Research Group",
       "label": "PARALLEL PRACTICE - MAKERS IN RESIDENCY",
-      "description": "Together with the  Craft Council &nbsp;and King's College London Cultural Institute."
+      "description": "Parallel Practice: a makers-in-residency programme with the Crafts Council and King's College London Cultural Institute (2016)."
     },
     {
-      "path": "/read-me-1",
-      "file": "read-me-1.html",
+      "path": "/publications",
+      "file": "publications.html",
       "title": "Selected publications — Complex Nanophotonics Research Group",
       "label": "Selected publications",
       "description": "Selected publications in nanophotonics and complex photonics, with links to PhD theses from the group.",
@@ -38,8 +39,8 @@
       "hero_html": "<h1>Selected publications</h1>"
     },
     {
-      "path": "/take-action",
-      "file": "take-action.html",
+      "path": "/join",
+      "file": "join.html",
       "title": "Join Us — Complex Nanophotonics Research Group",
       "label": "Join Us",
       "description": "Enquiries about joining the Complex Nanophotonics Research Group at Imperial College London.",
@@ -52,48 +53,37 @@
       "file": "r-sapienza.html",
       "title": "Riccardo Sapienza — Complex Nanophotonics Research Group",
       "label": "Riccardo Sapienza",
-      "description": "Riccardo Sapienza",
+      "description": "Riccardo Sapienza, Professor of Physics at Imperial College London: career and education.",
       "image": "/assets/media/038349609417-bones.webp",
       "image_alt": "Close-up of the porous, interconnected structure of bone",
       "hero_html": "<h1>Riccardo Sapienza</h1>"
     },
     {
-      "path": "/what-we-do",
-      "file": "what-we-do.html",
+      "path": "/about",
+      "file": "about.html",
       "title": "What We Do — Complex Nanophotonics Research Group",
       "label": "What We Do",
-      "description": "What We Do",
+      "description": "Who we are and how we work: nanophotonics of complex systems, our laboratories at Imperial College London, teaching, outreach and open science.",
       "image": "/assets/media/68f11792f9dd-multiplescatterin02blue.webp",
       "image_alt": "Illustration of blue light scattering through a cluster of spherical particles",
       "hero_html": "<h1>What We Do</h1>"
     },
     {
-      "path": "/projects",
-      "file": "projects.html",
+      "path": "/research",
+      "file": "research.html",
       "title": "Research — Complex Nanophotonics Research Group",
       "label": "Research",
-      "description": "Research projects",
+      "description": "Our research: time-varying metamaterials, complex photonic networks for neuromorphic computing, single-photon emitters and hyperuniform disordered photonics, with the META4D, LUMINOUS and SPARK projects.",
       "image": "/assets/media/a4736122352e-Soraya_inthelabV2.webp",
       "image_alt": "A researcher working on an optical experiment in the nanophotonics laboratory",
       "hero_html": "<h1>Research projects</h1>"
-    },
-    {
-      "path": "/home",
-      "file": "home-alias.html",
-      "title": "Complex Nanophotonics Research Group",
-      "label": "Complex Nanophotonics Research Group",
-      "description": "We study the physics of light at the nanoscale    Complex Nanophotonics    Learn More",
-      "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
-      "image_alt": "Abstract blue illustration of connected glowing points forming a network",
-      "home": true,
-      "hero_html": "<p class=\"hero-affiliation\"><span>Imperial College London</span><span class=\"affiliation-divider\" aria-hidden=\"true\">·</span><span>Department of Physics</span></p><h1><span class=\"hero-title-top\">Complex</span><br><span class=\"hero-title-accent\">Nanophotonics</span></h1><p class=\"hero-description\">We explore how light interacts with matter at the nanoscale, and how to control it in space and time.</p><div class=\"hero-actions\"><a class=\"button-primary\" href=\"/projects/\">Explore research</a><a class=\"button-secondary\" href=\"/team/\">Meet the team</a></div>"
     },
     {
       "path": "/team",
       "file": "team.html",
       "title": "The Team — Complex Nanophotonics Research Group",
       "label": "The Team",
-      "description": "The Team",
+      "description": "Meet the Complex Nanophotonics group at Imperial College London: researchers, PhD students and alumni.",
       "image": "/assets/media/38e758212e59-OurTeam2025.webp",
       "image_alt": "The Complex Nanophotonics group gathered together in 2025",
       "hero_html": "<h1>The Team</h1>"
@@ -103,60 +93,30 @@
       "file": "outreach.html",
       "title": "Outreach — Complex Nanophotonics Research Group",
       "label": "Outreach",
-      "description": "Outreach",
+      "description": "Public lectures, exhibitions, festivals and art–science collaborations from the Complex Nanophotonics group.",
       "image": "/assets/media/b456806161c8-RS_Utopia2016.webp",
       "image_alt": "Riccardo Sapienza presenting light-trapping research at UTOPIA, alongside optical demonstration objects",
       "hero_html": "<h1>Outreach</h1>"
-    },
-    {
-      "path": "/projects-1",
-      "file": "projects-1.html",
-      "title": "Research — Complex Nanophotonics Research Group",
-      "label": "Research",
-      "description": "Research projects",
-      "image": "/assets/media/743c318cc04c-lines_abstract_background_point_scheme_1920x1080.webp",
-      "image_alt": "Abstract illustration of blue and pink glowing points connected by lines",
-      "hero_html": "<h1>Research projects</h1>"
     },
     {
       "path": "/contact",
       "file": "contact.html",
       "title": "Contact — Complex Nanophotonics Research Group",
       "label": "Contact",
-      "description": "Contact",
+      "description": "How to find the Complex Nanophotonics group: Blackett Laboratory, Department of Physics, Imperial College London, South Kensington, London SW7 2AZ.",
       "image": "/assets/media/0e952d889482-Cour_int-rieure_Imperial_College_1287x782.webp",
       "image_alt": "Imperial College London buildings with illuminated windows at dusk",
       "hero_html": "<h1>Contact</h1>"
-    },
-    {
-      "path": "/outreach-1",
-      "file": "outreach-1.html",
-      "title": "Outreach — Complex Nanophotonics Research Group",
-      "label": "Outreach",
-      "description": "Research projects",
-      "image": "/assets/media/98f515a77d8c-tumblr_mjdttrQLOJ1rkz363o7_1280.webp",
-      "image_alt": "Sunlight entering a narrow sandstone canyon between curved rock walls",
-      "hero_html": "<h1>Research projects</h1>"
     },
     {
       "path": "/hyperuniform",
       "file": "hyperuniform.html",
       "title": "Hyperuniform — Complex Nanophotonics Research Group",
       "label": "Hyperuniform",
-      "description": "Hyperuniform project",
+      "description": "Hyperuniform disordered photonic materials: how constrained randomness controls light transport, emission and absorption.",
       "image": "/assets/media/cb703eb04141-HPU_cropped.webp",
       "image_alt": "A two-dimensional hyperuniform network of irregular white polygons on a black background",
       "hero_html": "<h1>Hyperuniform project</h1>"
-    },
-    {
-      "path": "/projects-2",
-      "file": "projects-2.html",
-      "title": "Research — Complex Nanophotonics Research Group",
-      "label": "Research",
-      "description": "Research projects",
-      "image": "/assets/media/743c318cc04c-lines_abstract_background_point_scheme_1920x1080.webp",
-      "image_alt": "Abstract illustration of blue and pink glowing points connected by lines",
-      "hero_html": "<h1>Research projects</h1>"
     },
     {
       "path": "/coral",
@@ -173,14 +133,14 @@
       "file": "romaintirole.html",
       "title": "Romain Tirole — Complex Nanophotonics Research Group",
       "label": "Romain Tirole",
-      "description": "Research, people and publications from the Complex Nanophotonics Research Group at Imperial College London."
+      "description": "Romain Tirole: research on light diffraction in time-varying metasurfaces in the Complex Nanophotonics group."
     },
     {
       "path": "/grcposter2022",
       "file": "grcposter2022.html",
       "title": "Romain Tirole poster — Complex Nanophotonics Research Group",
       "label": "Romain Tirole poster",
-      "description": "Research, people and publications from the Complex Nanophotonics Research Group at Imperial College London."
+      "description": "Romain Tirole poster page for GRC Plasmonics and Nanophotonics and Frontiers in Optics, 2022."
     },
     {
       "path": "/resources",
@@ -191,5 +151,15 @@
       "image": "/assets/media/814c2d9ece7d-Molecules_glare_communication_3428x1928.webp",
       "image_alt": "Abstract blue illustration of connected glowing points forming a network"
     }
-  ]
+  ],
+  "redirects": {
+    "/read-me-1": "/publications/",
+    "/take-action": "/join/",
+    "/what-we-do": "/about/",
+    "/projects": "/research/",
+    "/home": "/",
+    "/projects-1": "/research/",
+    "/projects-2": "/research/",
+    "/outreach-1": "/outreach/"
+  }
 }

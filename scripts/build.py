@@ -52,7 +52,7 @@ def build(base='', origin='https://sapienzalab.org'):
             image_tag = '<img class="hero-image" src="' + html.escape(image, quote=True) + '" alt="' + html.escape(page.get('image_alt', ''), quote=True) + '" fetchpriority="high">'
             hero_copy = page.get('hero_html') or '<h1>' + html.escape(page['label']) + '</h1>'
             hero = '<section class="hero' + (' hero-home' if page.get('home') else '') + '" aria-label="' + html.escape(page['label'], quote=True) + '">' + image_tag + '<div class="hero-copy">' + hero_copy + '</div></section>'
-        body = template.substitute(title=html.escape(page['title']), description=html.escape(page['description'], quote=True), canonical=html.escape(canonical, quote=True), image_meta=('<meta property="og:image" content="' + html.escape(origin + base + image, quote=True) + '">' if image else ''), favicon=config['favicon'], body_class=('has-hero' if image else 'no-hero') + ' page-' + ('home' if not path else ('home-alias' if path == 'home' else path.replace('/', '-'))), hero=hero, content=content)
+        body = template.substitute(title=html.escape(page['title']), description=html.escape(page['description'], quote=True), canonical=html.escape(canonical, quote=True), image_meta='<meta property="og:image" content="' + html.escape(origin + base + (image or config['share_image']), quote=True) + '">', favicon=config['favicon'], body_class=('has-hero' if image else 'no-hero') + ' page-' + ('home' if not path else ('home-alias' if path == 'home' else path.replace('/', '-'))), hero=hero, content=content)
         for source_url, versioned_url in versioned_asset_urls.items():
             body = body.replace('"' + source_url + '"', '"' + versioned_url + '"')
         body = rooted_links(body, base)
@@ -60,6 +60,17 @@ def build(base='', origin='https://sapienzalab.org'):
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(body)
         canonical_urls.append(canonical)
+    # Old addresses keep working: each gets a small page that forwards to the new one.
+    for old, new in config.get('redirects', {}).items():
+        target = base + new
+        page_html = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved — Complex Nanophotonics Research Group</title>'
+                     '<meta name="robots" content="noindex"><link rel="canonical" href="' + html.escape(origin + target, quote=True) + '">'
+                     '<meta http-equiv="refresh" content="0; url=' + html.escape(target, quote=True) + '">'
+                     '<script>location.replace(' + json.dumps(target) + '+location.search+location.hash)</script></head>'
+                     '<body><p>This page has moved to <a href="' + html.escape(target, quote=True) + '">' + html.escape(origin + new) + '</a>.</p></body></html>')
+        output = destination / old.strip('/') / 'index.html'
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(page_html)
     not_found = template.substitute(title='Page not found — Complex Nanophotonics Research Group', description='Find research, people and publications from the Complex Nanophotonics Research Group.', canonical=origin+base+'/', image_meta='', favicon=config['favicon'], body_class='no-hero', hero='', content='<div class="not-found"><h1>Page not found</h1><p>The page may have moved. Explore our research, team or publications using the navigation above.</p><a href="/">Return to the homepage</a></div>')
     for source_url, versioned_url in versioned_asset_urls.items():
         not_found = not_found.replace('"' + source_url + '"', '"' + versioned_url + '"')

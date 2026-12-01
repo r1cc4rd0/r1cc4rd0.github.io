@@ -35,6 +35,10 @@ def check(base=''):
     for route in config['pages']:
         page=destination/route['path'].strip('/')/'index.html'
         if page not in parsed:problems.append('Missing route '+route['path'])
+    routes={'/'+route['path'].strip('/')+'/' if route['path'].strip('/') else '/' for route in config['pages']}
+    for old,new in config.get('redirects',{}).items():
+        if new not in routes:problems.append('Redirect '+old+' points to unknown route '+new)
+        if not (destination/old.strip('/')/'index.html').is_file():problems.append('Missing redirect page '+old)
     count=0
     for page, model in parsed.items():
         for tag,key,reference in model.references:
