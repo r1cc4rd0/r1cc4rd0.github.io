@@ -51,7 +51,7 @@ def build(base='', origin='https://sapienzalab.org'):
             image_tag = '<img class="hero-image" src="' + html.escape(image, quote=True) + '" alt="' + html.escape(page.get('image_alt', ''), quote=True) + '" fetchpriority="high">'
             hero_copy = page.get('hero_html') or '<h1>' + html.escape(page['label']) + '</h1>'
             hero = '<section class="hero' + (' hero-home' if page.get('home') else '') + '" aria-label="' + html.escape(page['label'], quote=True) + '">' + image_tag + '<div class="hero-copy">' + hero_copy + '</div></section>'
-        body = template.substitute(title=html.escape(page['title']), description=html.escape(page['description'], quote=True), canonical=html.escape(canonical, quote=True), image_meta=('<meta property="og:image" content="' + html.escape(origin + base + image, quote=True) + '">' if image else ''), favicon=config['favicon'], body_class='has-hero' if image else 'no-hero', hero=hero, content=content)
+        body = template.substitute(title=html.escape(page['title']), description=html.escape(page['description'], quote=True), canonical=html.escape(canonical, quote=True), image_meta=('<meta property="og:image" content="' + html.escape(origin + base + image, quote=True) + '">' if image else ''), favicon=config['favicon'], body_class=('has-hero' if image else 'no-hero') + ' page-' + ('home' if not path else ('home-alias' if path == 'home' else path.replace('/', '-'))), hero=hero, content=content)
         for source_url, versioned_url in stylesheet_urls.items():
             body = body.replace('href="' + source_url + '"', 'href="' + versioned_url + '"')
         body = rooted_links(body, base)
