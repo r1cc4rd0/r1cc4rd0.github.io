@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Sapienza Lab circular photonic network</title>
+  <desc id="desc">An irregular white network inside a dark circle, with a connected branch and circular rim highlighted in pink.</desc>
+  <defs><clipPath id="network"><circle cx="32" cy="32" r="27"/></clipPath></defs>
+  <circle cx="32" cy="32" r="30" fill="#090d11" stroke="#ed45a4" stroke-width="2"/>
+  <g clip-path="url(#network)" fill="none" stroke="#f7fafb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 5 L23 14 L41 16 L51 6"/>
+    <path d="M23 14 L14 31 L3 30"/>
+    <path d="M41 16 L34 31 L23 47 L15 61"/>
+    <path d="M14 31 L23 47"/>
+    <path d="M34 31 L49 42 L62 28"/>
+    <path d="M49 42 L44 61"/>
+    <path d="M41 16 L34 31 L23 47" stroke="#ed45a4" stroke-width="3.5"/>
+  </g>
+</svg>
