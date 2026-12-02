@@ -47,25 +47,11 @@
       }
     },
     {
-      "path": "/outreach-2",
-      "file": "outreach-2.html",
-      "title": "Outreach_news — Complex Nanophotonics Research Group",
-      "label": "Outreach_news",
-      "description": "Outreach news from the Complex Nanophotonics group."
-    },
-    {
-      "path": "/outreach-2/2016/8/7/parallel-practice-makers-in-residency",
-      "file": "outreach-2__2016__8__7__parallel-practice-makers-in-residency.html",
-      "title": "PARALLEL PRACTICE - MAKERS IN RESIDENCY — Complex Nanophotonics Research Group",
-      "label": "PARALLEL PRACTICE - MAKERS IN RESIDENCY",
-      "description": "Parallel Practice: a makers-in-residency programme with the Crafts Council and King's College London Cultural Institute (2016)."
-    },
-    {
       "path": "/publications",
       "file": "publications.html",
       "title": "Selected publications — Complex Nanophotonics Research Group",
       "label": "Selected publications",
-      "description": "Selected publications in nanophotonics and complex photonics, with links to PhD theses from the group.",
+      "description": "Selected publications in nanophotonics and complex photonics, with links to Ph.D. theses from the group.",
       "image": "/assets/media/fb79c823032c-hydrophobic0132.webp",
       "image_alt": "Illustration of a droplet filled with blue spherical particles resting on a reflective surface",
       "hero_html": "<h1>Selected publications</h1>"
@@ -115,7 +101,7 @@
       "file": "team.html",
       "title": "The Team — Complex Nanophotonics Research Group",
       "label": "The Team",
-      "description": "Meet the Complex Nanophotonics group at Imperial College London: researchers, PhD students and alumni.",
+      "description": "Meet the Complex Nanophotonics group at Imperial College London: researchers, Ph.D. students and alumni.",
       "image": "/assets/media/38e758212e59-OurTeam2025.webp",
       "image_alt": "The Complex Nanophotonics group gathered together in 2025",
       "hero_html": "<h1>The Team</h1>"
@@ -161,20 +147,6 @@
       "hero_html": "<h1>H2020-MSCA-ITN-2019 project CORAL - COntrolling network RAndom Lasers on chip</h1>"
     },
     {
-      "path": "/romaintirole",
-      "file": "romaintirole.html",
-      "title": "Romain Tirole — Complex Nanophotonics Research Group",
-      "label": "Romain Tirole",
-      "description": "Romain Tirole: research on light diffraction in time-varying metasurfaces in the Complex Nanophotonics group."
-    },
-    {
-      "path": "/grcposter2022",
-      "file": "grcposter2022.html",
-      "title": "Romain Tirole poster — Complex Nanophotonics Research Group",
-      "label": "Romain Tirole poster",
-      "description": "Romain Tirole poster page for GRC Plasmonics and Nanophotonics and Frontiers in Optics, 2022."
-    },
-    {
       "path": "/resources",
       "file": "resources.html",
       "label": "Resources",
@@ -192,6 +164,8 @@
     "/home": "/",
     "/projects-1": "/research/",
     "/projects-2": "/research/",
-    "/outreach-1": "/outreach/"
+    "/outreach-1": "/outreach/",
+    "/outreach-2": "/outreach/",
+    "/outreach-2/2016/8/7/parallel-practice-makers-in-residency": "/outreach/"
   }
 }
