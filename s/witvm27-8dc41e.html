@@ -2,14 +2,14 @@
 #wit{font:17px/1.55 "Helvetica Neue",Arial,sans-serif;color:#392f25;background:#f4eee8;container-type:inline-size;overflow-wrap:anywhere}
 #wit *{box-sizing:border-box}
 #wit :is(header,footer,#apply){background:#25211f;color:#f4eee8}
-#wit :is(nav,section,footer,.hero){padding:6% 7%;position:relative;scroll-margin-top:95px}
-#wit :is(nav,footer){display:flex;align-items:center;gap:3%;padding-block:24px;border-bottom:1px solid #ffffff30;flex-wrap:wrap}
+#wit :where(nav,section,footer,.hero){padding:0 7%;position:relative;scroll-margin-top:95px}
+#wit :is(nav,footer){display:flex;align-items:center;gap:3%;padding-block:16px;border-bottom:1px solid #ffffff30;flex-wrap:wrap}
 #wit strong{margin-right:auto;font-size:23px;letter-spacing:-1px}
 #wit span,#wit header b,#wit #apply b{color:#ffb185}
 #wit a{color:inherit;font:500 15px/1.5 Arial,sans-serif;text-decoration:underline;text-underline-offset:5px}
 #wit nav a{text-decoration:none}
 #wit a:hover{color:#a23d22}
-#wit :is(header,footer,#apply) a:hover{color:#ffab7c}
+#wit :where(header,footer,#apply) a:not(.btn):hover{color:#ffab7c}
 #wit .hero{overflow:hidden;background:radial-gradient(ellipse at 80% 53%,#423437,transparent 49%)}
 #wit svg{position:absolute;width:59%;height:100%;top:0;right:-7%;mask-image:linear-gradient(90deg,transparent,#000 28%)}
 #wit svg g{animation:witflow 15s ease-in-out infinite alternate;transform-origin:50% 50%}
@@ -23,7 +23,7 @@
 #wit h3{font-size:30px;margin-top:52px}
 #wit p{font:400 clamp(18px,1.65cqw,24px)/1.5 "Helvetica Neue",Arial,sans-serif;color:inherit;max-width:64ch;margin:20px 0}
 #wit a.btn{display:inline-block;padding:16px 23px;margin:10px 22px 12px 0;border-radius:50px;background:#f4eee8;color:#081832;text-decoration:none}
-#wit a.btn:hover{background:#ffb185;color:#07152c}
+#wit a.btn:hover,#wit a.btn:focus-visible{outline-color:#fff;background:#ffb185;color:#07152c}
 #wit small{display:block;font:400 15px/1.45 Arial,sans-serif;margin-top:7px;opacity:.82}
 #wit #people{background:#e8ded4}
 #wit .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:34px 0}
@@ -51,7 +51,7 @@
 #wit .wit-clock{position:absolute;top:50%;right:1.5%;width:46%;aspect-ratio:914/410;transform:translateY(-50%);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
 #wit .wit-clock img{display:block;position:absolute;width:125.93%;max-width:none;height:auto;left:-12.965%;top:-37%;filter:saturate(.88) sepia(.06)}
 @container(max-width:760px){#wit .wit-clock{width:100%;right:0;top:auto;transform:none;bottom:0}#wit .hero{padding-bottom:52%}#wit .hero svg{bottom:-10cqw}}
-#wit .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:3%;align-items:center;padding:6% 4%}
+#wit .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:3%;align-items:center;padding:3.8% 4%}
 #wit .copy{grid-area:1/1;min-width:0}
 #wit .art{grid-area:1/2;position:relative;z-index:1}
 #wit .art .wit-clock{position:relative;inset:auto;width:100%;transform:none}
@@ -62,8 +62,8 @@
 #wit #venue img{display:block;width:100%;height:auto;max-height:none;object-fit:cover;margin:24px 0}
 @container(max-width:760px){#wit .hero{display:flex;flex-direction:column-reverse;align-items:stretch;gap:30px;padding:20px 6% 36px}#wit #venue img{max-height:none}}
 #wit .partners a:nth-child(n+3){border-top:1px solid #ffffff55}
-#wit .grid a{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:#a49487;text-decoration-thickness:1px;text-underline-offset:.16em}
-#wit .grid a:hover,#wit .grid a:focus-visible{color:#934129;text-decoration-color:currentColor}
+#wit .grid a{font:inherit;color:inherit;text-decoration:none;text-decoration-color:#a49487;text-decoration-thickness:1px;text-underline-offset:.16em}
+#wit .grid a:hover,#wit .grid a:focus-visible{color:#934129;text-decoration:underline;text-decoration-color:currentColor}
 #wit section{padding-block:clamp(30px,3.6cqw,64px)}
 #wit #science p{font-size:clamp(16px,1.3cqw,19px);line-height:1.4;margin:0}
 #wit #science p+p{margin-top:12px}
@@ -77,6 +77,31 @@
 #wit .venue-info p{font-size:17px;line-height:1.42;margin:8px 0}
 #wit .venue-info b{font:inherit;font-weight:600;text-transform:none;letter-spacing:inherit;color:inherit}
 @container(max-width:700px){#wit .venue-info{grid-template-columns:1fr}}
+#wit .grid div{min-width:0}
+#wit .grid small{line-height:1.3}
+#wit .partners a:hover{color:white}
+@container(max-width:760px){
+#wit nav{padding:10px 6% 5px;gap:0}
+#wit nav strong{margin-bottom:0}
+#wit nav a{display:flex;align-items:center;min-height:44px}
+#wit .hero{gap:20px;padding-block:12px 22px}
+#wit h1{margin:12px 0 18px}
+#wit .copy p{font-size:17px;margin:12px 0}
+#wit .copy small{margin-top:8px}
+#wit .copy a.btn{margin:6px 0 10px;padding:12px 18px}
+#wit .partners{margin-top:10px}
+#wit section{padding:26px 6%}
+#wit h2{font-size:32px;margin:16px 0}
+#wit h3{font-size:26px;margin:24px 0 14px}
+#wit .grid{gap:12px 16px;margin:16px 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+#wit .grid div{padding-top:9px;font-size:17px;line-height:1.2}
+#wit .grid a{display:block;text-wrap:balance}
+#wit .grid small{font-size:14px;margin-top:4px}
+#wit #apply p,#wit #venue p{font-size:16px;line-height:1.42;margin:12px 0}
+#wit #venue img{margin:15px 0}
+#wit #venue iframe{height:260px!important}
+}
+@container(max-width:355px){#wit .grid{grid-template-columns:1fr}}
 </style>
 <div id="wit">
 <header><nav aria-label="Workshop"><strong>WiTVM <span>2027</span></strong><a href="#science">About</a><a href="#people">Speakers</a><a href="#venue">Venue</a><a href="#apply">Abstracts ↓</a></nav>
@@ -85,7 +110,7 @@
 <a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-abstracts-2">Abstract Submission ↗</a>
 <a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-organisers2027">Organizers ↗</a>
 <a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-1-2/sponsors27">Sponsors ↗</a>
-<a href="https://meta4d.co.uk/workshop-on-wave-propagation-and-material-response-in-time-varying-media" aria-label="Previous editions, WiVTM2025">Previous editions ↗</a>
+<a href="https://meta4d.co.uk/workshop-on-wave-propagation-and-material-response-in-time-varying-media" aria-label="Previous editions, WiTVM2025">Previous editions ↗</a>
 </div></div>
 <div class="copy">
 <h1>Waves in<br>Time-Varying<br><span>Media</span></h1>
@@ -93,32 +118,32 @@
 <a class="btn" href="#apply">Submit an abstract ↘</a> <a href="#people">Meet the speakers ↓</a>
 <small>Abstract deadline &nbsp;·&nbsp; 30 December 2026</small></div></div></header>
 <section id="science"><b>01 &nbsp; / &nbsp; The workshop</b>
-<h2>Time-varying metamaterials.</h2>
+<h2>Time-varying metamaterials</h2>
 <p>What happens when a wave interacts with a medium whose response changes on timescales shorter than the wave’s oscillation period?</p>
-<p>Following the 2025 workshop, we return to London for three days of discussion across optics, electromagnetism, acoustics and condensed matter physics.</p>
-<p>More info on the previous edition can be found here <a href="https://meta4d.co.uk/workshop-on-wave-propagation-and-material-response-in-time-varying-media">WiVTM2025 ↗</a>.</p></section>
+<p>From time reflection and frequency conversion to photonic time crystals and synthetic motion, temporal modulation opens new possibilities for controlling waves and their interaction with matter.</p>
+<p>Following the first edition in 2025, we return to London for three days of discussion across optics, electromagnetism, acoustics and condensed matter physics.</p></section>
 <section id="people"><b>02 &nbsp; / &nbsp; Speakers</b><h2>Keynote speakers</h2>
 <div class="grid key"><div><a href="https://rottergroup.itp.tuwien.ac.at/" target="_blank" rel="noopener noreferrer">Stefan Rotter</a><small>TU Wien</small></div>
 <div><a href="https://people.epfl.ch/romain.fleury" target="_blank" rel="noopener noreferrer">Romain Fleury</a><small>EPFL</small></div>
 <div><a href="https://www.saot.fau.de/person/dr-hanieh-fattahi/" target="_blank" rel="noopener noreferrer">Hanieh Fattahi</a><small>Max Planck Institute for the Science of Light</small></div>
 <div><a href="https://oic.seu.edu.cn/oicenglish/2026/0522/c68504a568550/page.htm" target="_blank" rel="noopener noreferrer">Tie Jun Cui</a><small>Southeast University</small></div>
-<div><a href="https://www.southampton.ac.uk/people/5wzflr/professor-nikolay-zheludev" target="_blank" rel="noopener noreferrer">Nikolay Zheludev</a><small>University of Southampton &amp; NTU Singapore</small></div></div>
-<h3>Invited speakers</h3><div class="grid"><div><a href="https://profiles.imperial.ac.uk/j.pendry" target="_blank" rel="noopener noreferrer">John Pendry</a><small>Imperial College London</small></div>
+<div><a href="https://www.southampton.ac.uk/people/5wzflr/professor-nikolay-zheludev" target="_blank" rel="noopener noreferrer">Nikolay Zheludev</a><small>University of Southampton &amp; Nanyang Technological University</small></div></div>
+<h3>Invited speakers</h3><div class="grid"><div><a href="https://physics.utexas.edu/directory/edoardo-baldini" target="_blank" rel="noopener noreferrer">Edoardo Baldini</a><small>University of Texas at Austin</small></div>
+<div><a href="https://dr.ntu.edu.sg/cris/rp/rp00556" target="_blank" rel="noopener noreferrer">Yidong Chong</a><small>Nanyang Technological University</small></div>
+<div><a href="https://researchportal.hw.ac.uk/en/persons/marcello-ferrera/" target="_blank" rel="noopener noreferrer">Marcello Ferrera</a><small>Heriot-Watt University</small></div>
 <div><a href="https://www.institut-langevin.espci.fr/emmanuel_fort?lang=fr" target="_blank" rel="noopener noreferrer">Emmanuel Fort</a><small>ESPCI Paris</small></div>
+<div><a href="https://sites.google.com/view/kunx" target="_blank" rel="noopener noreferrer">Kun Woo Kim</a><small>Chung-Ang University</small></div>
+<div><a href="https://www.polytechnique.edu/en/directory/laplace-yannis" target="_blank" rel="noopener noreferrer">Yannis Laplace</a><small>CNRS, Institut Polytechnique de Paris</small></div>
+<div><a href="https://www.redleonardo.es/beneficiario/alejandro-manjavacas-arevalo/" target="_blank" rel="noopener noreferrer">Alejandro Manjavacas</a><small>CSIC</small></div>
+<div><a href="https://www.researchgate.net/profile/Hadiseh-Nasari" target="_blank" rel="noopener noreferrer">Hadiseh Nasari</a><small>City College of New York (CUNY)</small></div>
+<div><a href="https://qemisd.seas.harvard.edu/team/richarda-niemann" target="_blank" rel="noopener noreferrer">Richarda Niemann</a><small>Vanderbilt University</small></div>
+<div><a href="https://profiles.imperial.ac.uk/j.pendry" target="_blank" rel="noopener noreferrer">John Pendry</a><small>Imperial College London</small></div>
+<div><a href="https://www.birmingham.ac.uk/staff/profiles/physics/Price-Hannah" target="_blank" rel="noopener noreferrer">Hannah Price</a><small>University of Birmingham</small></div>
 <div><a href="https://www.ksop.kit.edu/school_members_rockstuhl_carsten.php" target="_blank" rel="noopener noreferrer">Carsten Rockstuhl</a><small>Karlsruhe Institute of Technology</small></div>
 <div><a href="https://phys.technion.ac.il/en/component/adm/person/57" target="_blank" rel="noopener noreferrer">Moti Segev</a><small>Technion</small></div>
+<div><a href="https://tzin.bgu.ac.il/~sivanyon/" target="_blank" rel="noopener noreferrer">Yonatan Sivan</a><small>Ben-Gurion University of the Negev</small></div>
 <div><a href="https://portal.research.lu.se/en/persons/anne-lise-viotti/" target="_blank" rel="noopener noreferrer">Anne-Lise Viotti</a><small>Lund University</small></div>
-<div><a href="https://physics.utexas.edu/directory/edoardo-baldini" target="_blank" rel="noopener noreferrer">Edoardo Baldini</a><small>University of Texas at Austin</small></div>
-<div><a href="https://www.researchgate.net/profile/Hadiseh-Nasari" target="_blank" rel="noopener noreferrer">Hadiseh Nasari</a><small>City College of New York, CUNY</small></div>
-<div><a href="https://piers.org/profile.html?uid=Wang341221" target="_blank" rel="noopener noreferrer">Xuchen Wang</a><small>Harbin Engineering University</small></div>
-<div><a href="https://researchportal.hw.ac.uk/en/persons/marcello-ferrera/" target="_blank" rel="noopener noreferrer">Marcello Ferrera</a><small>Heriot-Watt University</small></div>
-<div><a href="https://www.redleonardo.es/beneficiario/alejandro-manjavacas-arevalo/" target="_blank" rel="noopener noreferrer">Alejandro Manjavacas</a><small>CSIC, Madrid</small></div>
-<div><a href="https://dr.ntu.edu.sg/cris/rp/rp00556" target="_blank" rel="noopener noreferrer">Yidong Chong</a><small>Nanyang Technological University</small></div>
-<div><a href="https://www.polytechnique.edu/en/directory/laplace-yannis" target="_blank" rel="noopener noreferrer">Yannis Laplace</a><small>CNRS, Institut Polytechnique de Paris</small></div>
-<div><a href="https://qemisd.seas.harvard.edu/team/richarda-niemann" target="_blank" rel="noopener noreferrer">Richarda Niemann</a><small>Vanderbilt University</small></div>
-<div><a href="https://www.birmingham.ac.uk/staff/profiles/physics/Price-Hannah" target="_blank" rel="noopener noreferrer">Hannah Price</a><small>University of Birmingham</small></div>
-<div><a href="https://sites.google.com/view/kunx" target="_blank" rel="noopener noreferrer">Kun Woo Kim</a><small>Chung-Ang University</small></div>
-<div><a href="https://tzin.bgu.ac.il/~sivanyon/" target="_blank" rel="noopener noreferrer">Yonatan Sivan</a><small>Ben-Gurion University</small></div></div>
+<div><a href="https://piers.org/profile.html?uid=Wang341221" target="_blank" rel="noopener noreferrer">Xuchen Wang</a><small>Harbin Engineering University</small></div></div>
 <a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-1-1-1">Latest speaker list ↗</a></section>
 <section id="apply"><b>03 &nbsp; / &nbsp; Call for abstracts</b><h2>Submit by 30 December 2026</h2>
 <p>Email your abstract as a PDF of up to two A4 pages including references. Use at least 10 pt type and include the presenting author’s surname in the filename. You may include one figure covering up to a third of a page.</p>
@@ -131,7 +156,7 @@
 <div class="venue-info"><div><strong>Workshop rooms</strong><p>Talks take place in the <b>Union Concert Hall</b>. Head to the <b>Union Dining Hall</b> for registration, posters, coffee and lunch.</p><p>Open 08:00–18:00 each day, 24–26 May 2027.</p></div>
 <div><strong>Getting there</strong><p>South Kensington Underground station is about a 10-minute walk away. The Piccadilly, District and Circle lines serve the station.</p><p>From Heathrow, take the Piccadilly line directly to South Kensington.</p></div></div>
 
-<img src="../assets/media/066ee0154e78-imp_130820_campus1_1287x782.webp" alt="Queen’s Tower above yellow flowers at Imperial College London" loading="lazy"><iframe title="Imperial College Union, Beit Quadrangle" loading="lazy" width="100%" height="350" style="display:block;border:0;height:clamp(270px,32cqw,420px);margin:0 0 12px" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.188%2C51.492%2C-0.165%2C51.504&amp;layer=mapnik&amp;marker=51.50014%2C-0.17811"></iframe>
+<img src="../assets/media/066ee0154e78-imp_130820_campus1_1287x782.webp" alt="Queen’s Tower above yellow flowers at Imperial College London" loading="lazy"><iframe title="Imperial College Union, Beit Quadrangle" loading="lazy" width="100%" height="350" style="display:block;border:0;height:clamp(270px,32cqw,420px);margin:0 0 12px" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.1816%2C51.4980%2C-0.1746%2C51.5023&amp;layer=mapnik&amp;marker=51.50014%2C-0.17811"></iframe>
 <div style="display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline"><span style="color:inherit">Beit Quadrangle · Imperial College Union</span><a href="https://www.openstreetmap.org/?mlat=51.50014&amp;mlon=-0.17811#map=16/51.50014/-0.17811" target="_blank" rel="noopener noreferrer">Open larger map ↗</a><a href="https://www.imperialcollegeunion.org/contact-us">Union directions ↗</a></div></section>
 <footer><strong>META4D</strong><a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-organisers2027">Organizers ↗</a><a href="https://meta4d.co.uk/waves-in-time-varying-media-workshop-1-2/sponsors27">Sponsors ↗</a></footer></div>
 </body></html>
